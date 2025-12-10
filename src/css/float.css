@@ -1,0 +1,9 @@
+img {
+    width: 500x;
+    height: 500px;
+    clip-path: circle(150px);
+    float: right;
+    shape-outside: circle(40%);
+
+
+}
